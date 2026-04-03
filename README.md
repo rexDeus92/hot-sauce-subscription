@@ -180,6 +180,41 @@ The site features 3 exclusive hot sauces:
 | `npm run dev` | Start development server |
 | `npm run build` | Build for production |
 | `npm run preview` | Preview production build |
+| `npm run deploy` | Build and deploy to GitHub Pages |
+
+## 🚀 Deploy to GitHub Pages
+
+The project is pre-configured for GitHub Pages deployment using the `gh-pages` package.
+
+### One-Command Deployment:
+
+```bash
+npm run deploy
+```
+
+This will:
+1. Build the production version (`npm run build`)
+2. Deploy the `dist` folder to the `gh-pages` branch
+
+### Manual Deployment Steps:
+
+1. Make sure your code is committed to the `main` branch
+2. Run: `npm run deploy`
+3. Wait 1-2 minutes for GitHub Pages to update
+4. Visit: `https://rexdeus92.github.io/hot-sauce-subscription`
+
+### GitHub Pages Configuration:
+
+1. Go to your repository **Settings** → **Pages**
+2. Under **Source**, select `Deploy from a branch`
+3. Select branch: `gh-pages` and folder: `/ (root)`
+4. Click **Save**
+
+### Important Notes:
+
+- The `base` path in `vite.config.js` is set to `/hot-sauce-subscription/` for production
+- If your repository name changes, update the `base` path in `vite.config.js`
+- The `dist/` folder is gitignored and only generated during builds
 
 ## 🎯 Future Enhancements
 

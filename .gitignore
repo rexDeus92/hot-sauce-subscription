@@ -19,4 +19,10 @@ npm-debug.log*
 .env
 .env.local
 
+# Build output
+/dist/
+
+# GitHub Pages cache
+/.gh-pages/
+
 
